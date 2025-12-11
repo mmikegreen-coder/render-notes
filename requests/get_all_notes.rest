@@ -2,3 +2,9 @@ GET http://localhost:3001/api/notes
 
 ###
 GET http://localhost:3001/api/notes/69369b5a4c82f47cd9d697f2
+
+###
+GET http://localhost:3001/api/notes/79369b5a4c82f47cd9d697f3
+
+###
+GET http://localhost:3001/api/notes/somereallybadid
